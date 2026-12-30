@@ -15,18 +15,18 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz?lastModified=1797493581&rev=1e69be93f90631933f1b6cb823bc985c152d2575",
-    "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
-    "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
-    "lastModified": 1797493581
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1154531.060cb18a61fd/nixexprs.tar.xz?lastModified=1798524010&rev=060cb18a61fdd3569a330ce3caff61c8dc76af71",
+    "rev": "060cb18a61fdd3569a330ce3caff61c8dc76af71",
+    "narHash": "sha256-jAfwhheEtMA45JwmN+htwud4tRoiRWc1JhFfcwYESsg=",
+    "lastModified": 1798524010
   },
   "rust-overlay": {
     "type": "github",
     "owner": "oxalica",
     "repo": "rust-overlay",
-    "rev": "eb3ba250edb172dd250eb0665c8e46b39f6a7e8d",
-    "narHash": "sha256-8nGcDiriZBI7ROvf+UuLGXMeDtNvRxAADfAHt90TKMo=",
-    "lastModified": 1797842411,
+    "rev": "1f26bb4b0f4cecf7c26719a27b80a581808b037b",
+    "narHash": "sha256-s2Rb9doqtgLWQ9nxrZ62fyJp6yvMp1mOjMp8+hIFBgU=",
+    "lastModified": 1798535976,
     "public": true
   }
 }

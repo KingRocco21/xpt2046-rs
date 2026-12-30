@@ -27,8 +27,13 @@ serde = { version = "1.0.230", optional = true, default-features = false, featur
 static_cell = "2.1.1"
 
 [features]
-serde = ["dep:serde"]
-defmt = ["dep:defmt"]
+serde = ["dep:serde", "glam/serde"]
+defmt = [
+    "dep:defmt",
+    "embedded-graphics/defmt",
+    "embedded-hal/defmt-03",
+    "embedded-hal-async/defmt-03",
+]
 nrf = []
 
 [lints.rust]
