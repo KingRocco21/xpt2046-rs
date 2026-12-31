@@ -1,32 +1,22 @@
 {
   "$declared": {
-    "flake-utils": "github:numtide/flake-utils",
     "nixpkgs": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz",
     "rust-overlay": "github:oxalica/rust-overlay"
   },
-  "flake-utils": {
-    "type": "github",
-    "owner": "numtide",
-    "repo": "flake-utils",
-    "rev": "cd489559845d81f673a12885576016c65cbe9363",
-    "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
-    "lastModified": 1794427683,
-    "public": true
-  },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1154531.060cb18a61fd/nixexprs.tar.xz?lastModified=1798524010&rev=060cb18a61fdd3569a330ce3caff61c8dc76af71",
-    "rev": "060cb18a61fdd3569a330ce3caff61c8dc76af71",
-    "narHash": "sha256-jAfwhheEtMA45JwmN+htwud4tRoiRWc1JhFfcwYESsg=",
-    "lastModified": 1798524010
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1155442.c844c7349079/nixexprs.tar.xz?lastModified=1798613536&rev=c844c734907996d0ba3628f9b4815934b41e6248",
+    "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
+    "narHash": "sha256-wgwDaOoK6o5SgQVK8Iha6xCdSewllUOOmAVSelLAOT8=",
+    "lastModified": 1798613536
   },
   "rust-overlay": {
     "type": "github",
     "owner": "oxalica",
     "repo": "rust-overlay",
-    "rev": "1f26bb4b0f4cecf7c26719a27b80a581808b037b",
-    "narHash": "sha256-s2Rb9doqtgLWQ9nxrZ62fyJp6yvMp1mOjMp8+hIFBgU=",
-    "lastModified": 1798535976,
+    "rev": "a1f0647af3cee99ebb5588c72b326ec46437bd9f",
+    "narHash": "sha256-sT3h7y+LNJZb9RojEr6/eHUKUxtVo3RShpQ3IQosz60=",
+    "lastModified": 1798708126,
     "public": true
   }
 }

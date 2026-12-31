@@ -61,8 +61,5 @@ nixpkgs = "nixpkgs"
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
 
-[inputs.flake-utils]
-url = "github:numtide/flake-utils"
-
 [inputs.rust-overlay]
 url = "github:oxalica/rust-overlay"
